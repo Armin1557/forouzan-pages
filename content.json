@@ -1,0 +1,264 @@
+{
+  "projects": [
+    {
+      "id": "nov-eyfel",
+      "titleFa": "تبلیغات خوشبوکننده ایفل",
+      "titleEn": "Eyfel diffuser advertisement",
+      "type": "image",
+      "width": 2000,
+      "height": 2000,
+      "cover": "assets/projects/nov-2026/eyfel.webp",
+      "media": "assets/projects/nov-2026/eyfel.webp"
+    },
+    {
+      "id": "nov-perfume",
+      "titleFa": "طراحی تبلیغات عطر",
+      "titleEn": "Perfume advertisement",
+      "type": "image",
+      "width": 2000,
+      "height": 2000,
+      "cover": "assets/projects/nov-2026/perfume.webp",
+      "media": "assets/projects/nov-2026/perfume.webp"
+    },
+    {
+      "id": "nov-perfume-guide",
+      "titleFa": "کاور معرفی عطرهای زنانه",
+      "titleEn": "Perfume editorial cover",
+      "type": "image",
+      "width": 2000,
+      "height": 2000,
+      "cover": "assets/projects/nov-2026/perfume-guide.webp",
+      "media": "assets/projects/nov-2026/perfume-guide.webp"
+    },
+    {
+      "id": "nov-asoude-shopping",
+      "titleFa": "بنر فروشگاه آسوده خرید",
+      "titleEn": "Asoude shopping banner",
+      "type": "image",
+      "width": 2048,
+      "height": 699,
+      "cover": "assets/projects/nov-2026/asoude-shopping.webp",
+      "media": "assets/projects/nov-2026/asoude-shopping.webp"
+    },
+    {
+      "id": "resilience",
+      "titleFa": "تدوین سینمایی گفت‌وگو دربارهٔ تاب‌آوری",
+      "titleEn": "Resilience · Cinematic interview edit",
+      "type": "video",
+      "width": 1920,
+      "height": 1080,
+      "cover": "assets/projects/dec-2026/resilience-cover.webp",
+      "media": "streams/28411a57c365880a380f8217/index.m3u8"
+    },
+    {
+      "id": "dubai-realty",
+      "titleFa": "تدوین ریلز سرمایه‌گذاری در املاک دبی",
+      "titleEn": "Dubai real estate · Investment reel",
+      "type": "video",
+      "width": 608,
+      "height": 1080,
+      "cover": "assets/projects/dec-2026/dubai-realty-cover.webp",
+      "media": "streams/e99d3d7ec0636a021cb45682/index.m3u8"
+    },
+    {
+      "id": "creative-commitment",
+      "titleFa": "تدوین پادکست دربارهٔ تعهد به کار خلاقانه",
+      "titleEn": "Creative commitment · Podcast edit",
+      "type": "video",
+      "width": 608,
+      "height": 1080,
+      "cover": "assets/projects/dec-2026/creative-commitment-cover.webp",
+      "media": "streams/4ae279154ffcd0e0ebe63e26/index.m3u8"
+    },
+    {
+      "id": "condo-sale",
+      "titleFa": "تدوین ریلز داستان فروش آپارتمان",
+      "titleEn": "The condo sale · Real estate reel",
+      "type": "video",
+      "width": 608,
+      "height": 1080,
+      "cover": "assets/projects/dec-2026/condo-sale-cover.webp",
+      "media": "streams/68ac8a010dc1365adfb20c89/index.m3u8"
+    },
+    {
+      "id": "nov-mind-motion",
+      "titleFa": "موشن‌گرافیک ذهن و واقعیت",
+      "titleEn": "Mind and reality motion design",
+      "type": "video",
+      "width": 608,
+      "height": 1080,
+      "cover": "assets/projects/nov-2026/mind-motion-cover.webp",
+      "media": "streams/b3e32363116792b9bf680c10/index.m3u8"
+    },
+    {
+      "id": "nov-talk-edit",
+      "titleFa": "تدوین ویدئوی گفت‌وگو",
+      "titleEn": "Talking-head video editing",
+      "type": "video",
+      "width": 608,
+      "height": 1080,
+      "cover": "assets/projects/nov-2026/talk-edit-cover.webp",
+      "media": "streams/7d5e38717b0cc60088f53879/index.m3u8"
+    },
+    {
+      "id": "nov-cinematic",
+      "titleFa": "تدوین ویدئوی روایی",
+      "titleEn": "Narrative video editing",
+      "type": "video",
+      "width": 608,
+      "height": 1080,
+      "cover": "assets/projects/nov-2026/cinematic-cover.webp",
+      "media": "streams/748e95633349957509100a42/index.m3u8"
+    },
+    {
+      "id": "nov-social-edit",
+      "titleFa": "تدوین ویدئو برای اینستاگرام",
+      "titleEn": "Instagram video editing",
+      "type": "video",
+      "width": 680,
+      "height": 1080,
+      "cover": "assets/projects/nov-2026/social-edit-cover.webp",
+      "media": "streams/0220236729843a38c71a6c6e/index.m3u8"
+    },
+    {
+      "id": "nov-company",
+      "titleFa": "موشن معرفی شرکت",
+      "titleEn": "Company introduction motion design",
+      "type": "video",
+      "width": 608,
+      "height": 1080,
+      "cover": "assets/projects/nov-2026/company-cover.webp",
+      "media": "streams/4fac16ce08fbd88fee8e749a/index.m3u8"
+    },
+    {
+      "id": "upload-1",
+      "titleFa": "تبلیغات کفش نایکی",
+      "titleEn": "Nike shoe advertisement",
+      "type": "image",
+      "width": 2000,
+      "height": 2000,
+      "cover": "assets/projects/user-upload/A02-2.webp",
+      "media": "assets/projects/user-upload/A02-2.webp"
+    },
+    {
+      "id": "upload-2",
+      "titleFa": "تبلیغات هدفون اپل",
+      "titleEn": "Apple headphones advertisement",
+      "type": "image",
+      "width": 2000,
+      "height": 2000,
+      "cover": "assets/projects/user-upload/A02.webp",
+      "media": "assets/projects/user-upload/A02.webp"
+    },
+    {
+      "id": "upload-3",
+      "titleFa": "تبلیغات ساعت هوشمند",
+      "titleEn": "Smartwatch advertisement",
+      "type": "image",
+      "width": 2000,
+      "height": 2000,
+      "cover": "assets/projects/user-upload/A14.webp",
+      "media": "assets/projects/user-upload/A14.webp"
+    },
+    {
+      "id": "upload-4",
+      "titleFa": "کاور استراتژی گرافیکی",
+      "titleEn": "Graphic strategy cover",
+      "type": "image",
+      "width": 2000,
+      "height": 2000,
+      "cover": "assets/projects/user-upload/A22.webp",
+      "media": "assets/projects/user-upload/A22.webp"
+    },
+    {
+      "id": "upload-12",
+      "titleFa": "کاور این آدم واقعاً دوستت دارد؟",
+      "titleEn": "Does this person really love you? cover",
+      "type": "image",
+      "width": 2000,
+      "height": 2000,
+      "cover": "assets/projects/user-upload/این آدم واقعا....webp",
+      "media": "assets/projects/user-upload/این آدم واقعا....webp"
+    },
+    {
+      "id": "upload-5",
+      "titleFa": "بنر معرفی دختر گمشده",
+      "titleEn": "Gone Girl film banner",
+      "type": "image",
+      "width": 1600,
+      "height": 900,
+      "cover": "assets/projects/user-upload/A28.webp",
+      "media": "assets/projects/user-upload/A28.webp"
+    },
+    {
+      "id": "upload-6",
+      "titleFa": "بنر معرفی فیلم خشم",
+      "titleEn": "Fury film banner",
+      "type": "image",
+      "width": 1600,
+      "height": 900,
+      "cover": "assets/projects/user-upload/A29.webp",
+      "media": "assets/projects/user-upload/A29.webp"
+    },
+    {
+      "id": "upload-7",
+      "titleFa": "بنر معرفی فهرست شیندلر",
+      "titleEn": "Schindler’s List film banner",
+      "type": "image",
+      "width": 1600,
+      "height": 900,
+      "cover": "assets/projects/user-upload/A30.webp",
+      "media": "assets/projects/user-upload/A30.webp"
+    },
+    {
+      "id": "upload-8",
+      "titleFa": "بنر انیمیشن آوا",
+      "titleEn": "Ava animation banner",
+      "type": "image",
+      "width": 1600,
+      "height": 900,
+      "cover": "assets/projects/user-upload/A31.webp",
+      "media": "assets/projects/user-upload/A31.webp"
+    },
+    {
+      "id": "upload-9",
+      "titleFa": "بنر معرفی اوپنهایمر",
+      "titleEn": "Oppenheimer film banner",
+      "type": "image",
+      "width": 1800,
+      "height": 700,
+      "cover": "assets/projects/user-upload/A46.webp",
+      "media": "assets/projects/user-upload/A46.webp"
+    },
+    {
+      "id": "upload-10",
+      "titleFa": "بنر عطر خوراکی‌های اغواکننده",
+      "titleEn": "Seductive gourmand perfume banner",
+      "type": "image",
+      "width": 1600,
+      "height": 900,
+      "cover": "assets/projects/user-upload/A48.webp",
+      "media": "assets/projects/user-upload/A48.webp"
+    },
+    {
+      "id": "upload-video",
+      "titleFa": "نمونه‌کار ویدئو و تدوین",
+      "titleEn": "Video editing portfolio",
+      "type": "video",
+      "width": 644,
+      "height": 1080,
+      "cover": "assets/projects/user-upload/video-cover.webp",
+      "media": "streams/998d3d9938e39b71eb911016/index.m3u8"
+    }
+  ],
+  "contact": {
+    "email": "",
+    "phone": "",
+    "telegram": "https://t.me/forouzan100",
+    "whatsapp": "https://wa.me/forouzan100",
+    "whatsappHandle": "@forouzan100",
+    "linkedin": "https://www.linkedin.com/in/morteza-forozan-723902269",
+    "instagram": "https://www.instagram.com/morteza.forouzan/",
+    "studioInstagram": "https://instagram.com/shadow.cre"
+  }
+}
